@@ -1,0 +1,78 @@
+/* style.css */
+
+/* --- Configurações Gerais e Fundo Escuro --- */
+:root {
+    --fundo-principal: #1f1f2e; /* Azul Escuro/Preto */
+    --texto-claro: #f0f0f0;    /* Branco Suave */
+    --destaque: #00ff7f;       /* Verde Neon (para links e hashes) */
+    --fundo-card: #2c2c3e;     /* Fundo mais claro para o conteúdo */
+    --borda-fina: 1px solid #3a3a50;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--fundo-principal);
+    color: var(--texto-claro);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente (se necessário) */
+    min-height: 100vh;
+}
+
+/* --- Container Principal (Card) --- */
+.container {
+    width: 90%;
+    max-width: 700px;
+    padding: 30px;
+    background-color: var(--fundo-card);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); /* Sombra suave */
+    border: var(--borda-fina);
+}
+
+/* --- Estilo da Imagem (Gato/Steg) --- */
+img {
+    display: block;
+    width: 100%;
+    max-width: 300px; /* Tamanho razoável para a imagem */
+    height: auto;
+    border-radius: 8px;
+    margin: 0 auto 30px auto; /* Centraliza e adiciona margem inferior */
+    border: 3px solid var(--destaque); /* Borda de destaque */
+}
+
+/* --- Estilo dos Parágrafos e Links --- */
+p {
+    margin-bottom: 15px;
+    border-bottom: var(--borda-fina);
+    padding-bottom: 10px;
+}
+
+a {
+    color: var(--destaque); /* Cor de destaque neon */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #4cffae; /* Um tom mais claro ao passar o mouse */
+    text-decoration: underline;
+}
+
+/* --- Estilo do Hash SHA-256 --- */
+pre {
+    background-color: #11111a; /* Fundo ainda mais escuro para o código */
+    color: var(--destaque);
+    padding: 10px;
+    border-radius: 6px;
+    overflow-x: auto; /* Permite scroll se o hash for muito longo */
+    font-size: 0.9em;
+    word-break: break-all; /* Garante que o hash não quebre o layout */
+    margin-top: -10px; /* Puxa para cima para ficar mais perto do título */
+    margin-bottom: 20px;
+    border: 1px solid var(--destaque);
+}
